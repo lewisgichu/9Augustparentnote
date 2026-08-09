@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Sunday School Parent Note - August 9th, 2026">
+
+    <title>Sunday School Parent Note - August 9th, 2026</title>
+
+    <style>
+
+        /* =========================================================
+           GENERAL PAGE
+        ========================================================= */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background:
+                radial-gradient(circle at center, #f7efd8 0%, #e4d0a5 100%);
+            color: #3b2817;
+            font-family: Georgia, "Times New Roman", serif;
+            line-height: 1.7;
+        }
+
+
+        /* =========================================================
+           TOP DOWNLOAD BAR
+        ========================================================= */
+
+        .top-bar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+
+            width: 100%;
+
+            background: rgba(55, 35, 18, 0.96);
+
+            padding: 12px 15px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+
+            box-shadow: 0 3px 12px rgba(0,0,0,0.25);
+        }
+
+        .top-button {
+            border: none;
+            border-radius: 30px;
+
+            padding: 11px 20px;
+
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 15px;
+            font-weight: bold;
+
+            cursor: pointer;
+
+            transition: all 0.2s ease;
+        }
+
+        .download-button {
+            background: #e9b949;
+            color: #3b2817;
+        }
+
+        .print-button {
+            background: #f5ead0;
+            color: #3b2817;
+        }
+
+        .top-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+        }
+
+
+        /* =========================================================
+           SCROLL CONTAINER
+        ========================================================= */
+
+        .page-wrapper {
+            width: min(1100px, 94%);
+            margin: 45px auto;
+            position: relative;
+        }
+
+
+        /* =========================================================
+           MAIN SCROLL
+        ========================================================= */
+
+        .scroll {
+            position: relative;
+
+            background:
+                linear-gradient(
+                    to right,
+                    rgba(128, 79, 25, 0.13),
+                    transparent 5%,
+                    transparent 95%,
+                    rgba(128, 79, 25, 0.13)
+                ),
+                #fff8e8;
+
+            border: 1px solid #c49b58;
+
+            padding: 65px 85px 75px;
+
+            box-shadow:
+                0 12px 30px rgba(70, 43, 17, 0.25),
+                inset 0 0 45px rgba(139, 91, 36, 0.10);
+
+            min-height: 900px;
+        }
+
+
+        /* =========================================================
+           SCROLL ROLLS - LEFT AND RIGHT
+        ========================================================= */
+
+        .scroll::before,
+        .scroll::after {
+            content: "";
+
+            position: absolute;
+
+            top: -20px;
+            bottom: -20px;
+
+            width: 43px;
+
+            background:
+                linear-gradient(
+                    to right,
+                    #754617 0%,
+                    #c18a3d 18%,
+                    #e2bd72 40%,
+                    #b8782d 65%,
+                    #6f4018 100%
+                );
+
+            border: 1px solid #5c3515;
+
+            border-radius: 22px;
+
+            box-shadow:
+                inset 4px 0 5px rgba(255,255,255,0.25),
+                inset -5px 0 8px rgba(0,0,0,0.25),
+                3px 3px 10px rgba(0,0,0,0.2);
+        }
+
+        .scroll::before {
+            left: -25px;
+        }
+
+        .scroll::after {
+            right: -25px;
+        }
+
+
+        /* =========================================================
+           DECORATIVE SCROLL CORNERS
+        ========================================================= */
+
+        .corner {
+            position: absolute;
+
+            width: 80px;
+            height: 80px;
+
+            border-color: #a66b28;
+            opacity: 0.85;
+        }
+
+        .corner-tl {
+            top: 18px;
+            left: 22px;
+
+            border-top: 5px solid;
+            border-left: 5px solid;
+
+            border-radius: 35px 0 0 0;
+        }
+
+        .corner-tr {
+            top: 18px;
+            right: 22px;
+
+            border-top: 5px solid;
+            border-right: 5px solid;
+
+            border-radius: 0 35px 0 0;
+        }
+
+        .corner-bl {
+            bottom: 18px;
+            left: 22px;
+
+            border-bottom: 5px solid;
+            border-left: 5px solid;
+
+            border-radius: 0 0 0 35px;
+        }
+
+        .corner-br {
+            bottom: 18px;
+            right: 22px;
+
+            border-bottom: 5px solid;
+            border-right: 5px solid;
+
+            border-radius: 0 0 35px 0;
+        }
+
+
+        /* =========================================================
+           HEADER
+        ========================================================= */
+
+        .header {
+            text-align: center;
+            position: relative;
+            margin-bottom: 35px;
+        }
+
+        .star {
+            font-size: 35px;
+        }
+
+        .main-title {
+            margin: 5px 0 5px;
+
+            color: #5c3217;
+
+            font-size: clamp(27px, 5vw, 44px);
+
+            line-height: 1.2;
+
+            text-shadow: 1px 1px 0 #f5dca4;
+        }
+
+        .subtitle {
+            font-size: 20px;
+            font-weight: bold;
+            color: #8a5a24;
+        }
+
+        .date {
+            margin-top: 8px;
+
+            font-size: 17px;
+            color: #6c4724;
+        }
+
+        .ornament {
+            margin: 18px auto;
+
+            width: 230px;
+
+            border-top: 2px solid #b88642;
+
+            position: relative;
+        }
+
+        .ornament::after {
+            content: "✦";
+
+            position: absolute;
+
+            left: 50%;
+            top: -17px;
+
+            transform: translateX(-50%);
+
+            background: #fff8e8;
+
+            padding: 0 12px;
+
+            color: #a66b28;
+
+            font-size: 20px;
+        }
+
+
+        /* =========================================================
+           INTRODUCTION
+        ========================================================= */
+
+        .greeting {
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .greeting strong {
+            color: #6c3d18;
+        }
+
+
+        /* =========================================================
+           SECTION HEADINGS
+        ========================================================= */
+
+        .section {
+            margin: 35px 0;
+        }
+
+        .section-heading {
+            color: #6c3d18;
+
+            font-size: 25px;
+
+            border-bottom: 2px solid #d0a25c;
+
+            padding-bottom: 8px;
+
+            margin-bottom: 18px;
+        }
+
+
+        /* =========================================================
+           WEEKS
+        ========================================================= */
+
+        .week-list {
+            margin: 0;
+            padding: 0;
+
+            list-style: none;
+        }
+
+        .week-list li {
+            margin: 13px 0;
+            padding: 13px 16px;
+
+            background: rgba(223, 190, 125, 0.18);
+
+            border-left: 5px solid #b47b31;
+
+            border-radius: 4px;
+        }
+
+        .week-list strong {
+            color: #633a19;
+        }
+
+
+        /* =========================================================
+           KEY TRUTHS
+        ========================================================= */
+
+        .truth-box {
+            background: #fffdf5;
+
+            border: 1px solid #d6b477;
+
+            border-radius: 10px;
+
+            padding: 20px 25px;
+
+            box-shadow: 0 4px 12px rgba(80,50,20,0.08);
+        }
+
+        .truth-list {
+            list-style: none;
+
+            padding: 0;
+            margin: 0;
+        }
+
+        .truth-list li {
+            margin: 12px 0;
+
+            font-size: 17px;
+        }
+
+        .check {
+            color: #477a3c;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+
+        /* =========================================================
+           MEMORY VERSE
+        ========================================================= */
+
+        .memory-verse {
+            position: relative;
+
+            margin: 35px 0;
+
+            padding: 30px 35px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #f5dfac,
+                    #fff5d9
+                );
+
+            border: 2px solid #c3944d;
+
+            border-radius: 10px;
+
+            text-align: center;
+
+            box-shadow:
+                0 5px 15px rgba(76, 48, 20, 0.12);
+        }
+
+        .memory-label {
+            font-size: 16px;
+
+            text-transform: uppercase;
+
+            letter-spacing: 2px;
+
+            font-weight: bold;
+
+            color: #795022;
+
+            margin-bottom: 10px;
+        }
+
+        .verse {
+            font-size: 23px;
+
+            font-style: italic;
+
+            font-weight: bold;
+
+            color: #4d2d16;
+        }
+
+        .reference {
+            margin-top: 10px;
+
+            font-weight: bold;
+
+            color: #7a5223;
+        }
+
+
+        /* =========================================================
+           IMAGE
+        ========================================================= */
+
+        .featured-image {
+            text-align: center;
+
+            margin: 35px auto;
+        }
+
+        .featured-image img {
+            width: 100%;
+            max-width: 850px;
+
+            height: auto;
+
+            border: 8px solid #ead6a8;
+
+            outline: 1px solid #a87532;
+
+            box-shadow:
+                0 8px 20px rgba(60, 38, 17, 0.22);
+
+            border-radius: 4px;
+        }
+
+        .image-caption {
+            margin-top: 10px;
+
+            font-size: 14px;
+
+            font-style: italic;
+
+            color: #76522b;
+        }
+
+
+        /* =========================================================
+           THIS WEEK
+        ========================================================= */
+
+        .this-week {
+            background: rgba(211, 230, 195, 0.30);
+
+            border: 1px solid #9cb388;
+
+            border-radius: 10px;
+
+            padding: 20px 25px;
+        }
+
+        .this-week ul {
+            padding-left: 22px;
+        }
+
+        .this-week li {
+            margin: 9px 0;
+        }
+
+
+        /* =========================================================
+           ANNOUNCEMENTS
+        ========================================================= */
+
+        .announcement {
+            background: #fffdf6;
+
+            border: 1px solid #d1ae70;
+
+            border-radius: 10px;
+
+            margin: 15px 0;
+
+            padding: 18px 20px;
+
+            box-shadow: 0 3px 9px rgba(70,45,20,0.07);
+        }
+
+        .announcement-number {
+            display: inline-flex;
+
+            align-items: center;
+            justify-content: center;
+
+            width: 30px;
+            height: 30px;
+
+            margin-right: 8px;
+
+            border-radius: 50%;
+
+            background: #8a5a24;
+            color: white;
+
+            font-weight: bold;
+        }
+
+
+        /* =========================================================
+           CLOSING
+        ========================================================= */
+
+        .closing {
+            text-align: center;
+
+            margin-top: 50px;
+
+            padding-top: 30px;
+
+            border-top: 2px solid #c9a15d;
+
+            font-size: 18px;
+        }
+
+        .blessing {
+            font-size: 23px;
+
+            font-weight: bold;
+
+            color: #653b19;
+
+            margin-top: 15px;
+        }
+
+
+        /* =========================================================
+           FOOTER
+        ========================================================= */
+
+        footer {
+            text-align: center;
+
+            margin-top: 25px;
+
+            color: #76552f;
+
+            font-size: 13px;
+        }
+
+
+        /* =========================================================
+           MOBILE
+        ========================================================= */
+
+        @media (max-width: 700px) {
+
+            .top-bar {
+                padding: 10px;
+
+                flex-wrap: wrap;
+            }
+
+            .top-button {
+                font-size: 13px;
+
+                padding: 9px 14px;
+            }
+
+            .page-wrapper {
+                width: 91%;
+
+                margin-top: 30px;
+            }
+
+            .scroll {
+                padding: 50px 25px 55px;
+            }
+
+            .scroll::before,
+            .scroll::after {
+                width: 25px;
+            }
+
+            .scroll::before {
+                left: -14px;
+            }
+
+            .scroll::after {
+                right: -14px;
+            }
+
+            .corner {
+                width: 45px;
+                height: 45px;
+            }
+
+            .corner-tl,
+            .corner-tr {
+                top: 12px;
+            }
+
+            .corner-bl,
+            .corner-br {
+                bottom: 12px;
+            }
+
+            .corner-tl,
+            .corner-bl {
+                left: 10px;
+            }
+
+            .corner-tr,
+            .corner-br {
+                right: 10px;
+            }
+
+            .week-list li {
+                padding: 11px 12px;
+            }
+
+            .memory-verse {
+                padding: 22px 18px;
+            }
+
+            .verse {
+                font-size: 19px;
+            }
+
+            .section-heading {
+                font-size: 22px;
+            }
+        }
+
+
+        /* =========================================================
+           PRINT / SAVE AS PDF
+        ========================================================= */
+
+        @media print {
+
+            @page {
+                size: A4;
+                margin: 12mm;
+            }
+
+            body {
+                background: white;
+            }
+
+            .top-bar {
+                display: none !important;
+            }
+
+            .page-wrapper {
+                width: 100%;
+                margin: 0;
+            }
+
+            .scroll {
+                box-shadow: none;
+
+                border: 1px solid #b9955a;
+
+                padding: 35px 50px;
+            }
+
+            .scroll::before,
+            .scroll::after {
+                display: none;
+            }
+
+            .corner {
+                display: none;
+            }
+
+            .featured-image img {
+                max-width: 100%;
+            }
+
+            .section {
+                break-inside: avoid;
+            }
+
+            .memory-verse,
+            .truth-box,
+            .this-week,
+            .announcement {
+                break-inside: avoid;
+            }
+
+            footer {
+                margin-top: 20px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- =========================================================
+         TOP DOWNLOAD / PRINT BAR
+    ========================================================== -->
+
+    <div class="top-bar">
+
+        <button
+            class="top-button download-button"
+            onclick="downloadNote()">
+            ⬇️ Download Parent Note
+        </button>
+
+        <button
+            class="top-button print-button"
+            onclick="window.print()">
+            🖨️ Print / Save as PDF
+        </button>
+
+    </div>
+
+
+
+    <!-- =========================================================
+         SCROLL
+    ========================================================== -->
+
+    <div class="page-wrapper">
+
+        <main class="scroll">
+
+
+            <!-- Decorative corners -->
+
+            <div class="corner corner-tl"></div>
+            <div class="corner corner-tr"></div>
+            <div class="corner corner-bl"></div>
+            <div class="corner corner-br"></div>
+
+
+
+            <!-- =================================================
+                 HEADER
+            ================================================== -->
+
+            <header class="header">
+
+                <div class="star">🌟</div>
+
+                <h1 class="main-title">
+                    SUNDAY SCHOOL<br>
+                    PARENT NOTE
+                </h1>
+
+                <div class="subtitle">
+                    God's Mighty Messengers
+                </div>
+
+                <div class="date">
+                    August 9th, 2026
+                </div>
+
+                <div class="ornament"></div>
+
+            </header>
+
+
+
+            <!-- =================================================
+                 GREETING
+            ================================================== -->
+
+            <section>
+
+                <p class="greeting">
+                    💌 <strong>Dear parents and guardians,</strong>
+                </p>
+
+                <p>
+                    Thank you for entrusting us with teaching your dear child.
+                    We continued with our series on
+                    <strong>God's mighty messengers.</strong>
+                </p>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 IMAGE
+            ================================================== -->
+
+            <div class="featured-image">
+
+                <img
+                    src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-GLKiwIbDUfYT6b6j50EJxycHv4zc4pQQM3E9I8lwHqhdSaR8TgzNdnp55PpVT4pzBX1_1OFQa_9k0YKa6FvPubVpGxyzgNCfSb9TG_b8VaQsinoE8emb5tp1Bkag99xU2L26Lcf09s5BpHPxW8xVy0RJvGZVD2i4Bng3rwiGuaNV2CcN_SUNVA/s1776/160554783_2841019859485583_5394909325108109101_n.jpg"
+                    alt="God's New Covenant - Jeremiah 31:31-34"
+                    loading="lazy"
+                >
+
+                <div class="image-caption">
+                    God's New Covenant — Jeremiah 31:31–34
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 WHAT WE HAVE COVERED
+            ================================================== -->
+
+            <section class="section">
+
+                <h2 class="section-heading">
+                    📖 What We Have Covered So Far
+                </h2>
+
+
+                <ul class="week-list">
+
+                    <li>
+                        <strong>Week One — An introduction to God's messengers
+                        (his prophets):</strong>
+                        God loves us and has revealed Himself through the Bible.
+                    </li>
+
+
+                    <li>
+                        <strong>Week Two — Isaiah sees the Holy God:</strong>
+                        God is holy (not like any other being, without sin)
+                        and He wants us to live for Him.
+                    </li>
+
+
+                    <li>
+                        <strong>Week Three — Isaiah spoke about Jesus,
+                        our Saviour:</strong>
+                        Jesus is the promised Saviour of the world who takes
+                        our sins and brings us to God.
+                    </li>
+
+
+                    <li>
+                        <strong>Week Four — Jeremiah the weeping prophet
+                        is called by God:</strong>
+                        God is always with his servants as they share his
+                        good news and do his will.
+                    </li>
+
+
+                    <li>
+                        <strong>Week Five — Jeremiah spoke about the new
+                        covenant and a new heart:</strong>
+                        God can give me a new heart so that I can love Him
+                        and live for Him.
+                    </li>
+
+                </ul>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 KEY TRUTHS
+            ================================================== -->
+
+            <section class="section">
+
+                <h2 class="section-heading">
+                    🌿 Key Truths
+                </h2>
+
+
+                <div class="truth-box">
+
+                    <ul class="truth-list">
+
+                        <li>
+                            <span class="check">✔</span>
+                            God keeps all his promises, like sending Jesus
+                        </li>
+
+                        <li>
+                            <span class="check">✔</span>
+                            God wants hearts that love him
+                        </li>
+
+                        <li>
+                            <span class="check">✔</span>
+                            Only God can give me a new heart
+                        </li>
+
+                        <li>
+                            <span class="check">✔</span>
+                            Jesus died on the cross to forgive my sins so I
+                            can be close to God forever
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 MEMORY VERSE
+            ================================================== -->
+
+            <section class="memory-verse">
+
+                <div class="memory-label">
+                    📜 Memory Verse
+                </div>
+
+                <div class="verse">
+                    "I will forgive their sins, and I will no longer
+                    remember their wrongs."
+                </div>
+
+                <div class="reference">
+                    Jeremiah 31:34
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 THIS WEEK
+            ================================================== -->
+
+            <section class="section">
+
+                <h2 class="section-heading">
+                    🏠 This Week We Should
+                </h2>
+
+
+                <div class="this-week">
+
+                    <ul>
+
+                        <li>
+                            Thank God for his new unbreakable promise in Jesus.
+                        </li>
+
+                        <li>
+                            Thank God for his promise of a new heart.
+                        </li>
+
+                        <li>
+                            Ask God and other people to forgive me when I do wrong.
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 SUNDAY SCHOOL ANNOUNCEMENTS
+            ================================================== -->
+
+            <section class="section">
+
+                <h2 class="section-heading">
+                    📢 What's Happening in Sunday School
+                </h2>
+
+
+                <div class="announcement">
+
+                    <span class="announcement-number">1</span>
+
+                    <strong>VBS starts tomorrow!</strong>
+
+                    <p>
+                        VBS starts tomorrow from
+                        <strong>8:00 AM to 1:00 PM</strong>
+                        and will run until Friday.
+                    </p>
+
+                    <p>
+                        🛡️ We will be learning about
+                        <strong>the full armour of God!</strong>
+                    </p>
+
+                </div>
+
+
+
+                <div class="announcement">
+
+                    <span class="announcement-number">2</span>
+
+                    <strong>♟️ Chess Club is back!</strong>
+
+                    <p>
+                        Chess Club is back!
+                        Sign up your child.
+                    </p>
+
+                    <p>
+                        Children can join from as young as
+                        <strong>4 years old.</strong>
+                    </p>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 CLOSING
+            ================================================== -->
+
+            <section class="closing">
+
+                <p>
+                    Thank you for partnering with us as we teach our
+                    children God's Word and point them to Jesus.
+                </p>
+
+                <div class="blessing">
+                    May God bless you this week and give you peace. 🙏
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 FOOTER
+            ================================================== -->
+
+            <footer>
+
+                <div>
+                    🌿 Sunday School • God's Mighty Messengers 🌿
+                </div>
+
+                <div>
+                    August 9th, 2026
+                </div>
+
+            </footer>
+
+
+        </main>
+
+    </div>
+
+
+
+    <!-- =========================================================
+         DOWNLOAD FUNCTION
+    ========================================================== -->
+
+    <script>
+
+        function downloadNote() {
+
+            /*
+             * Creates a copy of the current webpage and
+             * downloads it as an HTML file.
+             */
+
+            const pageContent =
+                "<!DOCTYPE html>\n" +
+                document.documentElement.outerHTML;
+
+            const blob = new Blob(
+                [pageContent],
+                {
+                    type: "text/html;charset=utf-8"
+                }
+            );
+
+            const url = URL.createObjectURL(blob);
+
+            const link = document.createElement("a");
+
+            link.href = url;
+
+            link.download =
+                "Sunday-School-Parent-Note-August-9-2026.html";
+
+            document.body.appendChild(link);
+
+            link.click();
+
+            document.body.removeChild(link);
+
+            URL.revokeObjectURL(url);
+        }
+
+    </script>
+
+
+</body>
+</html>
